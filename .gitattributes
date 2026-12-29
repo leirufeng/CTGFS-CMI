@@ -1,0 +1,19 @@
+# Keep the byte-for-byte checksums of the released weights, data and manifests.
+Dataset/** -text
+models/** -text
+result/** -text
+metrics/** -text
+provenance/** -text
+reevaluation/** -text
+*.pt binary
+*.npz binary
+*.py text eol=lf
+# Original source fingerprints are used by the training preflight.
+circpu/** -text
+*.md text eol=lf
+provenance/*.md -text
+/LICENSE -text
+/requirements.txt -text
+/*.json -text
+.gitattributes text eol=lf
+.gitignore text eol=lf

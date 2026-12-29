@@ -932,8 +932,8 @@
       "sha256": "2354804ce4ea6ab987cbda345e5fa7a39f9c762d86eaa46b96e3ab6589b5558b"
     },
     "predict_10d.py": {
-      "bytes": 7463,
-      "sha256": "3c8446afa90c042f8543de38197bd7e366312d058c05c302fbe86927307f9273"
+      "bytes": 9693,
+      "sha256": "f4ec920dd98f162ed660a0bd68c7243171272951e8285fa2edbdedf23c99549b"
     },
     "provenance/original_protocol.md": {
       "bytes": 2289,
@@ -944,8 +944,8 @@
       "sha256": "aec9c422e7ddd28c7446370947aa79278e081e1d0c972552e24637a2b213625b"
     },
     "README_中文.md": {
-      "bytes": 3744,
-      "sha256": "f4f11053e7270b5a9ef94a35bcdf91288140154f4e5613b57a70fc4ccca80601"
+      "bytes": 4385,
+      "sha256": "a5c000f1861e46d60805c2dce94f597c09abd59b21f601fc987903b4519c3098"
     },
     "requirements.txt": {
       "bytes": 65,
@@ -962,6 +962,54 @@
     "result/CIRC-PU-transformer-reproduction-20261014/small/run_manifest.json": {
       "bytes": 1964,
       "sha256": "5d6977c257a2dbf9b298973617b9eaf058de62c94f78f056c9404facd569b141"
+    },
+    "README.md": {
+      "bytes": 4709,
+      "sha256": "940fd1f3b3a9eae29b7454c5e0c665b0caf74cc0bdb4c08f43fe33f71f24622a"
+    },
+    "train_10d.py": {
+      "bytes": 7169,
+      "sha256": "72c04fc6ea6a1edaad273e9f401a196eb4d7d2975dbfc0e11d2bb2fce217628d"
+    },
+    "tests/test_release.py": {
+      "bytes": 3516,
+      "sha256": "e43c82b76b8ece792b79411b0f63302b134fa36910fd73a5ef433b5c63aca9f0"
+    },
+    ".gitattributes": {
+      "bytes": 455,
+      "sha256": "9e50f4c275b7616737197dd26180e1151480cc008ba628ef3a2e11c3d7db0ea8"
+    },
+    ".gitignore": {
+      "bytes": 114,
+      "sha256": "c69a72fb8539477e46fb8beb4a4def5eb0af15a2ff0d55617c6534477c4a34a0"
+    },
+    "codes/__init__.py": {
+      "bytes": 79,
+      "sha256": "791df2286c0d69f346f2e0a7d78f7734d9fd73a108b96a84ec8a74b7201242b2"
+    },
+    "codes/data.py": {
+      "bytes": 125,
+      "sha256": "582c8e435667b0e356df277ce5d300d71f7ad07f2a6a0520060b12246f886f4e"
+    },
+    "codes/experiments_ablation.py": {
+      "bytes": 197,
+      "sha256": "9607c2228bc21bee3d500947d2f9bf4876f89d6e76c7d549a12a2bd1e5ad5a26"
+    },
+    "codes/experiments_model.py": {
+      "bytes": 151,
+      "sha256": "de5df4d5256a015c2d9494e648c51136f08a93a64663f091ea592f28206ae45d"
+    },
+    "codes/experiments_snapshot_stacking.py": {
+      "bytes": 215,
+      "sha256": "d005383037320b7ff9f2bf7e3c8ed333368f81e865290ca5a41047817a73840c"
+    },
+    "codes/model.py": {
+      "bytes": 127,
+      "sha256": "bf2f6faec70fd1eb63cf550d03357a641a6eb6b6eba7754ed2f959608762ff62"
+    },
+    "codes/run.py": {
+      "bytes": 163,
+      "sha256": "3247894f4c92e09de8b3475ec9fd4d923fdef0b7418ff458c21f042d0bbfd01b"
     }
   }
 }
